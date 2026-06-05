@@ -1,0 +1,9 @@
+data/
+logs/
+*.venv
+__pycache__/
+app.py
+check_balance.py
+config.py
+seed24.py
+phrases.py
